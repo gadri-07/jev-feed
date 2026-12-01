@@ -1,0 +1,17 @@
+article[data-jev-folded] {
+  box-sizing: border-box;
+  width: 100%;
+  background-color: #E551BA !important;
+}
+article[data-jev-folded] > :not(.jev-row) { display:none !important }
+.jev-row {
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  align-items: center;
+  gap: 1em;
+  padding: 1em;
+  color: #fff;
+  font: 600 14px system-ui;
+}
+.jev-row button { font:inherit; color:inherit; cursor:pointer; background:transparent; border:1px solid currentColor; border-radius:1em; padding:.25em .8em; }
